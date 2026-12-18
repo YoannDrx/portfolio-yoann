@@ -339,40 +339,7 @@ Stack technique : React Native, Next.js, React.js, Bootstrap, Google Analytics
 
 ---
 
-### EXP 8 — Caroline Senyk (freelance client)
-
-| Champ | Valeur |
-|-------|--------|
-| **Titre du poste** | Developpeur Front-end React |
-| **Entreprise** | Caroline Senyk — Artiste |
-| **Type d'emploi** | Freelance |
-| **Dates** | Octobre 2023 → Decembre 2023 |
-| **Lieu** | Paris, France |
-| **Modalite** | Remote |
-
-**Description :**
-
-```
-Developpement d'un portfolio artistique immersif pour une artiste plasticienne, avec une galerie photo interactive comme element central.
-
-Realisations :
-
-• Galerie photo interactive avec carousel fluide, lightbox plein ecran et effet water wave (ondulation) sur les images au survol
-• Integration de videos YouTube avec lecteur embarque et animations creatives de transition entre les sections
-• CMS integre avec Prisma pour la gestion autonome du contenu : ajout/suppression d'oeuvres, modification des textes, gestion des categories
-• Internationalisation complete FR/EN avec i18next : interface, contenus et metadonnees SEO dans les deux langues
-• Design sur mesure respectant l'univers artistique de la cliente
-
-Stack technique : Next.js, React, Bootstrap, Prisma, i18next, SASS
-```
-
-**Competences a tagger :** Next.js, React.js, Prisma, i18n, SASS, Portfolio, Design Creatif
-
-**Media :** https://www.caroline-senyk.fr/
-
----
-
-### EXP 9 — Nos Instants Precieux (cofondation)
+### EXP 8 — Nos Instants Precieux (cofondation)
 
 | Champ | Valeur |
 |-------|--------|
@@ -402,7 +369,7 @@ Stack technique : Next.js, React, Bootstrap
 
 ---
 
-### EXP 10 — Mail Certificate (freelance client)
+### EXP 9 — Mail Certificate (freelance client)
 
 | Champ | Valeur |
 |-------|--------|
@@ -435,7 +402,7 @@ Stack technique : React, Node.js, Express.js, Stripe, Twilio, Draft.js
 
 ---
 
-### EXP 11 — Test & Ride (freelance client)
+### EXP 10 — Test & Ride (freelance client)
 
 | Champ | Valeur |
 |-------|--------|
@@ -466,7 +433,7 @@ Stack technique : React Native, Redux Toolkit, Expo, Node.js, Express.js, MongoD
 
 ---
 
-### EXP 12 — Crazee Burger (freelance)
+### EXP 11 — Crazee Burger (freelance)
 
 | Champ | Valeur |
 |-------|--------|
@@ -496,7 +463,7 @@ Stack technique : React.js, Firebase (Firestore, Authentication), Styled Compone
 
 ---
 
-### EXP 13 — Cyclofix / Roulez Jeunesse (management operationnel)
+### EXP 12 — Cyclofix / Roulez Jeunesse (management operationnel)
 
 | Champ | Valeur |
 |-------|--------|
@@ -531,7 +498,7 @@ Competences cles : Operations Management, recrutement a grande echelle, B2B, par
 
 ---
 
-### EXP 14 — Couriier / Coursier.fr
+### EXP 13 — Couriier / Coursier.fr
 
 | Champ | Valeur |
 |-------|--------|
@@ -561,7 +528,7 @@ Competences cles : Logistique urbaine, optimisation de tournees, dispatch en tem
 
 ---
 
-### EXP 15 — Our Theory (musique professionnelle)
+### EXP 14 — Our Theory (musique professionnelle)
 
 | Champ | Valeur |
 |-------|--------|
@@ -591,7 +558,7 @@ Competences cles : Musique professionnelle, gestion de tournee internationale, c
 
 ---
 
-### EXP 16 — CUPRA x AVNIER (cinema / pub)
+### EXP 15 — CUPRA x AVNIER (cinema / pub)
 
 | Champ | Valeur |
 |-------|--------|
@@ -619,7 +586,7 @@ Realisations :
 
 ---
 
-### EXP 17 — Projection Avatar 3 (cinema)
+### EXP 16 — Projection Avatar 3 (cinema)
 
 | Champ | Valeur |
 |-------|--------|
@@ -648,7 +615,7 @@ Realisations :
 
 ---
 
-### EXP 18 — Projection Oppenheimer (cinema)
+### EXP 17 — Projection Oppenheimer (cinema)
 
 | Champ | Valeur |
 |-------|--------|
@@ -677,7 +644,7 @@ Realisations :
 
 ---
 
-### EXP 19 — Optic 2000 (cinema / pub)
+### EXP 18 — Optic 2000 (cinema / pub)
 
 | Champ | Valeur |
 |-------|--------|
@@ -704,7 +671,7 @@ Realisations :
 
 ---
 
-### EXP 20 — Studio Bagel / Canal Plus (cinema)
+### EXP 19 — Studio Bagel / Canal Plus (cinema)
 
 | Champ | Valeur |
 |-------|--------|
@@ -733,7 +700,7 @@ Realisations :
 
 ---
 
-### EXP 21 — UGC / CGR (cinema)
+### EXP 20 — UGC / CGR (cinema)
 
 | Champ | Valeur |
 |-------|--------|
@@ -800,9 +767,7 @@ Operations Management, B2B, Recrutement, Gestion de projet, Agile/Scrum, SEO, Pr
 | **Portfolio Yoann** | Portfolio personnel simulant une app iOS dans un cadre iPhone 14 Pro sur desktop, fullscreen sur mobile. 30+ composants iOS custom, animations CSS pur, double vue device/web, PWA, CV PDF genere dynamiquement, design system complet | Next.js 16, React 19, TypeScript, TailwindCSS, Playwright, Sharp | 2025 |
 | **EggscuseMe** | PWA de gestion de fraicheur des oeufs avec scanner IA Gemini Vision pour detecter automatiquement les dates de peremption. Alertes de fraicheur, historique de consommation, abonnement Stripe | Next.js 16, Gemini AI, Stripe, PWA | 2025 |
 | **Impulsion** | Plateforme de coaching sportif avec calendrier drag & drop, annotations video, visualisations 3D des performances et suivi de progression | Next.js, Three.js, Stripe | 2025 |
-| **Hyrun** | Coach IA pour HYROX & running : plans d'entrainement intelligents generes par IA, suivi nutritionnel, benchmarks de performance, communaute | Next.js, IA, React | 2025 |
 | **MyCryptoPilot** | Trading social crypto avec integration des APIs Binance et Bybit, paiements crypto natifs, bot Discord 24/7 pour les alertes, tableau de bord en temps reel | Next.js, Binance API, Bybit API, Discord Bot | 2025 |
-| **HomeGo** | Plateforme immobiliere avec donnees DVF (Demandes de Valeurs Foncieres), assistant IA de negociation, cartographie interactive Mapbox GL, estimations de prix | Next.js, Mapbox GL, IA | 2024 |
 
 ---
 

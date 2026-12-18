@@ -1,4 +1,4 @@
-# Audit éditorial V2 — 25 réalisations
+# Audit éditorial V2 — 22 réalisations
 
 Ce document est la grille de validation avant mise en production. Il ne remplace pas les données sources : toute cellule « à confirmer » doit être validée par Yoann avant qu’un fait, un chiffre, un rôle ou un statut ne soit reformulé dans le portfolio ou les CV.
 
@@ -16,21 +16,18 @@ Ce document est la grille de validation avant mise en production. Il ne remplace
 | 8 | MyCryptoPilot | 2025 | Étude de cas + constellation | `/[locale]/projects/mycryptopilot` | À confirmer — testnet/read-only, aucune promesse financière |
 | 9 | EggscuseMe | 2025 | Constellation | À confirmer | À confirmer |
 | 10 | Impulsion | 2025 | Constellation | À confirmer | À confirmer |
-| 11 | Hyrun | 2025 | Constellation | À confirmer | À confirmer |
-| 12 | HomeGo | 2024 | Constellation | À confirmer | À confirmer |
-| 13 | Portfolio Caroline | 2024 | Constellation | À confirmer | À confirmer |
-| 14 | Weil & Associés | 2023 | Constellation | À confirmer | À confirmer |
-| 15 | Agence Néon | 2023 | Constellation | À confirmer | À confirmer |
-| 16 | Mail Certificate | 2023 | Constellation | À confirmer | À confirmer |
-| 17 | Nos Instants Précieux | 2023 | Constellation | À confirmer | À confirmer |
-| 18 | Test and Ride | 2023 | Constellation | À confirmer | À confirmer |
-| 19 | Crazee Burger | 2023 | Constellation | À confirmer | À confirmer |
-| 20 | Cyclofix / Roulez Jeunesse | 2022 | Constellation + parcours | À confirmer | À confirmer |
-| 21 | CUPRA × AVNIER | 2026 | Constellation + parcours cinéma | À confirmer | À confirmer |
-| 22 | L’Odyssée — montage 70 mm au Grand Rex | 4 juillet 2026 | Constellation + parcours cinéma | [Le Grand Rex](https://www.legrandrex.com/cinema/4970) | Validé — employeur 2AVI, mission technique terminée |
-| 23 | Optic 2000 | 2023 | Constellation + parcours cinéma | À confirmer | À confirmer |
-| 24 | Oppenheimer — 70 mm Grand Rex | 2023 | Constellation + parcours cinéma | À confirmer | À confirmer |
-| 25 | Avatar — La Seine Musicale | 2025 | Constellation + parcours cinéma | À confirmer | À confirmer |
+| 11 | Weil & Associés | 2023 | Constellation | À confirmer | À confirmer |
+| 12 | Agence Néon | 2023 | Constellation | À confirmer | À confirmer |
+| 13 | Mail Certificate | 2023 | Constellation | À confirmer | À confirmer |
+| 14 | Nos Instants Précieux | 2023 | Constellation | À confirmer | À confirmer |
+| 15 | Test and Ride | 2023 | Constellation | À confirmer | À confirmer |
+| 16 | Crazee Burger | 2023 | Constellation | À confirmer | À confirmer |
+| 17 | Cyclofix / Roulez Jeunesse | 2022 | Constellation + parcours | À confirmer | À confirmer |
+| 18 | CUPRA × AVNIER | 2026 | Constellation + parcours cinéma | À confirmer | À confirmer |
+| 19 | L’Odyssée — montage 70 mm au Grand Rex | 4 juillet 2026 | Constellation + parcours cinéma | [Le Grand Rex](https://www.legrandrex.com/cinema/4970) | Validé — employeur 2AVI, mission technique terminée |
+| 20 | Optic 2000 | 2023 | Constellation + parcours cinéma | À confirmer | À confirmer |
+| 21 | Oppenheimer — 70 mm Grand Rex | 2023 | Constellation + parcours cinéma | À confirmer | À confirmer |
+| 22 | Avatar — La Seine Musicale | 2025 | Constellation + parcours cinéma | À confirmer | À confirmer |
 
 ## Questions obligatoires par réalisation
 

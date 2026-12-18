@@ -124,7 +124,6 @@ export function renderCvHtml(locale: Locale) {
     "MoodDay",
     "Weil & Associés",
     "Agence Néon",
-    "Caroline Senyk",
     "Nos Instants Précieux",
     "Mail Certificate",
     "Test & Ride",
